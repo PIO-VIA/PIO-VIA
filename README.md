@@ -92,21 +92,6 @@ My long-term ambition is to become a strong **Software / Platform Engineer**, bu
 
 ---
 
-## 🏗️ Featured Engineering Projects
-
-I believe projects should demonstrate engineering decisions, not just technology choices.
-
-Here are some areas where I'm building and experimenting:
-
-| PROJECT | ENGINEERING FOCUS |
-|:---|:---|
-| **GANDAL** | Private infrastructure, Kubernetes and developer platforms |
-| **Kadolyst** | Backend architecture, payments and application design |
-| **Collaborative Editor** | Real-time collaboration, CRDTs and cloud infrastructure |
-| **VPN Lab** | Linux networking, WireGuard and network namespaces |
-
-More details and source code can be found in my repositories.
-
 ---
 
 ## 📊 GitHub Analytics
